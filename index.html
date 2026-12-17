@@ -1,51 +1,90 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Pagina de receita</title>
+  <title>Local turístico — Curitiba</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <div id="page">
-  <img src="assets/main-image.jpg" alt="Imagem de um cupcake com graos de cafe e chantilly">
-  <main>
-    <section id="about">
-      <h1>Cupcake de café com chantilly</h1>
-      <p>O bolinho perfeito para acompanhar o café de todos os dias. É muito fácil e ainda por cima fica maravilhoso, com certeza vai impressionar. Faz e depois me conta o que achou!</p>
-      <p>Tempo: 1h10 <br>
-        Rendimento: 12 porções <br>
-        Dificuldade: fácil
-      </p>
-    </section>
-    <section id="ingredients"></section>
-    <h2>Ingredientes</h2>
-  <ul>
+    <header>
+      <span class="headline">Sua próxima viagem</span>
+      <h1>Conheça Curitiba</h1>
+    </header>
 
-      <li>1 e 1/2 xícara (chá) de água morna</li>
-      <li>1 colher (sopa) de café solúvel</li>
-      <li>3 ovos</li>
-      <li>1/2 xícara (chá) de óleo</li>
-      <li>2 xícaras (chá) de açúcar</li>
-      <li>2/3 de xícara (chá) de chocolate em pó</li>
-      <li>2 e 1/2 xícaras (chá) de farinha de trigo</li>
-      <li>1 colher (sopa) de fermento em pó químico</li>
-      <li>2 xícaras (chá) de chantilly pronto</li>
-      <li>Grãos de café para decorar</li>
-      <li>1 lata de leite condensado</li>
-      <li>1 colher (sopa) de café solúvel</li>
-      <li>1 colher (sopa) de chocolate em pó</li>
-      <li>2 colheres (sopa) de manteiga</li>
-    
-  </ul>
-    <section id="preparation"></section>
-    <h2>Modo de preparo</h2>
-    <p>
-      No liquidificador, bata a água, o café solúvel, os ovos, o óleo, o açúcar e o chocolate em pó até ficar homogêneo. Transfira para uma tigela, adicione a farinha e o fermento e misture com uma colher. Despeje em forminhas para cupcakes forradas com forminhas de papel e coloque em uma fôrma grande, um ao lado do outro. Leve ao forno médio, preaquecido, por 25 minutos ou até assar e dourar. Retire e deixe esfriar. <br><br>
-      Para o recheio, leve todos os ingredientes ao fogo médio, mexendo bem até engrossar. Desligue, deixe esfriar e coloque dentro de um saco de confeiteiro com bico perle. Reserve. Coloque o chantilly dentro de um saco de confeiteiro com bico pitanga e reserve. <br><br>
-      Para a montagem, faça um furo no centro dos cupcakes e recheie com o brigadeiro de café reservado. Decore as superfícies dos cupcakes com o chantilly reservado, fazendo círculos. Decore com grãos de café e leve à geladeira até o momento de servir.
-    </p>
-  </main>
+    <main>
+      <section id="about">
+        <figure>
+          <img src="assets/panoramica.jpeg" alt="Vista panorâmica de Curitiba">
+          <figcaption>Curitiba combina parques amplos, arquitetura marcante e roteiros fáceis de explorar a pé ou de ônibus.</figcaption>
+        </figure>
+        <p class="subtitle">
+          De espaços verdes icônicos a cafés e mercados tradicionais, a capital paranaense reúne passeios tranquilos e cheios de personalidade para todos os perfis de viajante.
+        </p>
+      </section>
+
+      <div class="divider"></div>
+
+      <section id="attractions">
+        <span class="headline">Para o seu roteiro</span>
+        <h2>Descubra 3 destinos imperdíveis em Curitiba</h2>
+        <p>
+          Planeje o seu passeio pelos pontos mais conhecidos da cidade e veja o que cada um oferece antes de montar o seu itinerário.
+        </p>
+
+        <article class="attraction">
+          <img src="assets/botanico.jpeg" alt="Jardim Botânico de Curitiba">
+          <h3>1. Jardim Botânico</h3>
+          <p>
+            Famoso pela estufa de vidro inspirada no Palácio de Cristal, o parque reúne trilhas, jardins geométricos e áreas ideais para fotos e caminhadas leves.
+          </p>
+          <ul>
+            <li>Bom para: fotos, caminhadas e manhãs tranquilas</li>
+          </ul>
+          <a href="#page">Saiba mais</a>
+        </article>
+
+        <article class="attraction">
+          <img src="assets/Tangua.jpeg" alt="Parque Tanguá em Curitiba">
+          <h3>2. Parque Tanguá</h3>
+          <p>
+            Construído em antigas pedreiras, oferece mirante sobre o lago, túnel escavado na rocha e um dos pores do sol mais disputados da região.
+          </p>
+          <ul>
+            <li>Bom para: pôr do sol, mirantes e passeios ao ar livre</li>
+          </ul>
+          <a href="#page">Saiba mais</a>
+        </article>
+
+        <article class="attraction">
+          <img src="assets/arame.jpeg" alt="Ópera de Arame em Curitiba">
+          <h3>3. Ópera de Arame</h3>
+          <p>
+            Teatro com estrutura tubular de aço e teto transparente cercado por lago e vegetação, unindo design marcante e programação cultural.
+          </p>
+          <ul>
+            <li>Bom para: arquitetura, cultura e passeios rápidos</li>
+          </ul>
+          <a href="#page">Saiba mais</a>
+        </article>
+      </section>
+
+      <div class="divider"></div>
+
+      <section id="closing">
+        <p>
+          Monte o roteiro no seu ritmo, ajuste os horários conforme o clima e aproveite cada parada com calma.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <p>Mateus Furlan • Projeto de estudo HTML e CSS</p>
+    </footer>
   </div>
 </body>
 </html>
